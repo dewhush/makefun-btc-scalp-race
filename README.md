@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/dewhush/makefun-btc-scalp-race/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/dewhush/makefun-btc-scalp-race/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+
+Entry for the make.fun bounty: https://make.fun/bounty/btc-race-4h-20261129-1500
+
 # BTC Scalp Race 4h — make.fun entry (Dew)
 
 Python 3, standard library only, no network, deterministic.
